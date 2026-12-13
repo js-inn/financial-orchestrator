@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T23:44:05.677851+00:00",
+  "last_updated": "2026-12-13T23:30:22.697846+00:00",
   "bills": [
     {
       "id": 1,
@@ -1462,6 +1462,34 @@
       "biller_name": "Co-working Space Desk Fee",
       "amount": 250.0,
       "due_date": "2026-12-12",
+      "status": "SUCCESS"
+    },
+    {
+      "id": 210,
+      "biller_name": "Hydro Edmonton Utility",
+      "amount": 145.8,
+      "due_date": "2026-12-13",
+      "status": "SUCCESS"
+    },
+    {
+      "id": 211,
+      "biller_name": "Edmonton Telecommunications",
+      "amount": 89.5,
+      "due_date": "2026-12-13",
+      "status": "SUCCESS"
+    },
+    {
+      "id": 212,
+      "biller_name": "Cloud Infrastructure Provider",
+      "amount": 45.0,
+      "due_date": "2026-12-13",
+      "status": "SUCCESS"
+    },
+    {
+      "id": 213,
+      "biller_name": "Co-working Space Desk Fee",
+      "amount": 250.0,
+      "due_date": "2026-12-13",
       "status": "SUCCESS"
     }
   ],
@@ -2928,6 +2956,34 @@
       "execution_timestamp": "2026-12-12T23:44:05.676240+00:00",
       "status": "SUCCESS",
       "response_payload": "{\"idempotency_key\": \"2f18b51814744b9e8c68f0c1a49145b456a8bbc34a2019fd4e18bb4c8660c996\", \"document\": {\"FIToFICstmrCdtTrf\": {\"GrpHdr\": {\"MsgId\": \"RTR-INS-BE035A1ADA42\", \"CreDtTm\": \"2026-12-12T23:44:05.676169+00:00\", \"NbOfTxs\": \"1\", \"SttlmInf\": {\"SttlmMtd\": \"CLRG\"}}, \"CdtTrfTxInf\": {\"PmtId\": {\"EndToEndId\": \"RTR-E2E-D3B748FB119D\"}, \"IntrBkSttlmAmt\": {\"Ccy\": \"CAD\", \"Value\": \"250.00\"}, \"Cdtr\": {\"Nm\": \"Co-working Space Desk Fee\"}, \"RmtInf\": {\"Ustrd\": \"Sole-proprietor automated settlement for bill ID 209\"}}}}, \"pacs_002_status_report\": {\"TxSts\": \"ACCP\", \"ClrSysRef\": \"RTR-CLR-FE3B50ED\"}, \"clearing_rail\": \"CANADIAN_RTR_SANDBOX\"}"
+    },
+    {
+      "id": 210,
+      "bill_id": 210,
+      "execution_timestamp": "2026-12-13T23:30:22.693288+00:00",
+      "status": "SUCCESS",
+      "response_payload": "{\"idempotency_key\": \"8cb40d6642d4a8003326584a73c996fe0b1b82f67f1322fd99d1f4f9bb0b87dd\", \"document\": {\"FIToFICstmrCdtTrf\": {\"GrpHdr\": {\"MsgId\": \"RTR-INS-83C8E9CD6ED4\", \"CreDtTm\": \"2026-12-13T23:30:22.693205+00:00\", \"NbOfTxs\": \"1\", \"SttlmInf\": {\"SttlmMtd\": \"CLRG\"}}, \"CdtTrfTxInf\": {\"PmtId\": {\"EndToEndId\": \"RTR-E2E-40BBA5FA95D7\"}, \"IntrBkSttlmAmt\": {\"Ccy\": \"CAD\", \"Value\": \"145.80\"}, \"Cdtr\": {\"Nm\": \"Hydro Edmonton Utility\"}, \"RmtInf\": {\"Ustrd\": \"Sole-proprietor automated settlement for bill ID 210\"}}}}, \"pacs_002_status_report\": {\"TxSts\": \"ACCP\", \"ClrSysRef\": \"RTR-CLR-842CEE03\"}, \"clearing_rail\": \"CANADIAN_RTR_SANDBOX\"}"
+    },
+    {
+      "id": 211,
+      "bill_id": 211,
+      "execution_timestamp": "2026-12-13T23:30:22.694169+00:00",
+      "status": "SUCCESS",
+      "response_payload": "{\"idempotency_key\": \"c0ee66ce01fde262b952ac41671bcede91891ec1ce0ee8896443663e75d0884d\", \"document\": {\"FIToFICstmrCdtTrf\": {\"GrpHdr\": {\"MsgId\": \"RTR-INS-246AA8A70689\", \"CreDtTm\": \"2026-12-13T23:30:22.694100+00:00\", \"NbOfTxs\": \"1\", \"SttlmInf\": {\"SttlmMtd\": \"CLRG\"}}, \"CdtTrfTxInf\": {\"PmtId\": {\"EndToEndId\": \"RTR-E2E-F62B32D91B65\"}, \"IntrBkSttlmAmt\": {\"Ccy\": \"CAD\", \"Value\": \"89.50\"}, \"Cdtr\": {\"Nm\": \"Edmonton Telecommunications\"}, \"RmtInf\": {\"Ustrd\": \"Sole-proprietor automated settlement for bill ID 211\"}}}}, \"pacs_002_status_report\": {\"TxSts\": \"ACCP\", \"ClrSysRef\": \"RTR-CLR-70040A58\"}, \"clearing_rail\": \"CANADIAN_RTR_SANDBOX\"}"
+    },
+    {
+      "id": 212,
+      "bill_id": 212,
+      "execution_timestamp": "2026-12-13T23:30:22.695248+00:00",
+      "status": "SUCCESS",
+      "response_payload": "{\"idempotency_key\": \"812a684a1285d0f88a94983451a889d9910b4711f8d59b76c0e1acc9cdee7fca\", \"document\": {\"FIToFICstmrCdtTrf\": {\"GrpHdr\": {\"MsgId\": \"RTR-INS-63D346476CE7\", \"CreDtTm\": \"2026-12-13T23:30:22.695179+00:00\", \"NbOfTxs\": \"1\", \"SttlmInf\": {\"SttlmMtd\": \"CLRG\"}}, \"CdtTrfTxInf\": {\"PmtId\": {\"EndToEndId\": \"RTR-E2E-29914B39441D\"}, \"IntrBkSttlmAmt\": {\"Ccy\": \"CAD\", \"Value\": \"45.00\"}, \"Cdtr\": {\"Nm\": \"Cloud Infrastructure Provider\"}, \"RmtInf\": {\"Ustrd\": \"Sole-proprietor automated settlement for bill ID 212\"}}}}, \"pacs_002_status_report\": {\"TxSts\": \"ACCP\", \"ClrSysRef\": \"RTR-CLR-A6F55D24\"}, \"clearing_rail\": \"CANADIAN_RTR_SANDBOX\"}"
+    },
+    {
+      "id": 213,
+      "bill_id": 213,
+      "execution_timestamp": "2026-12-13T23:30:22.696220+00:00",
+      "status": "SUCCESS",
+      "response_payload": "{\"idempotency_key\": \"de33aeb24ea485872b8858fab873fc3fb84bf6f346edc988b8c5c26c665846e2\", \"document\": {\"FIToFICstmrCdtTrf\": {\"GrpHdr\": {\"MsgId\": \"RTR-INS-194FE56777BA\", \"CreDtTm\": \"2026-12-13T23:30:22.696146+00:00\", \"NbOfTxs\": \"1\", \"SttlmInf\": {\"SttlmMtd\": \"CLRG\"}}, \"CdtTrfTxInf\": {\"PmtId\": {\"EndToEndId\": \"RTR-E2E-AD2F05D7058B\"}, \"IntrBkSttlmAmt\": {\"Ccy\": \"CAD\", \"Value\": \"250.00\"}, \"Cdtr\": {\"Nm\": \"Co-working Space Desk Fee\"}, \"RmtInf\": {\"Ustrd\": \"Sole-proprietor automated settlement for bill ID 213\"}}}}, \"pacs_002_status_report\": {\"TxSts\": \"ACCP\", \"ClrSysRef\": \"RTR-CLR-19B56B82\"}, \"clearing_rail\": \"CANADIAN_RTR_SANDBOX\"}"
     }
   ]
 }
